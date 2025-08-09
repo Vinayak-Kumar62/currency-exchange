@@ -1,0 +1,127 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-image: url("curr-img.jpg");
+  background-size: cover;
+}
+/* .container {
+  background-color: #f4e4ba;
+  padding: 2rem;
+  border-radius: 1rem;
+  min-height: 45vh;
+  width: 40vh;
+  position: relative;
+  z-index: 1;
+} */
+.container {
+  background-color: #f4e4ba;
+  padding: 2rem;
+  border-radius: 1rem;
+  min-height: 45vh;
+  width: 40vh;
+  position: relative;
+  z-index: 1;
+  transition: all 0.4s ease-in-out;
+  box-shadow: 0 0 0px rgba(0, 0, 0, 0);
+}
+
+.container:hover {
+  background-color: #fff6d8;
+  border-radius: 1.5rem;
+  transform: scale(1.03);
+  box-shadow: 0 0 25px rgba(169, 38, 103, 0.6);
+  outline: 2px solid transparent;
+  outline-offset: 4px;
+  animation: borderGlow 1s linear infinite alternate;
+}
+
+@keyframes borderGlow {
+  0% {
+    outline-color: #ff9a9e;
+  }
+  50% {
+    outline-color: #fad0c4;
+  }
+  100% {
+    outline-color: #ffdde1;
+  }
+}
+
+
+form {
+  margin: 2rem 0 1rem 0;
+}
+
+form select,
+button,
+input {
+  width: 100%;
+  border: none;
+  outline: none;
+  border-radius: 0.75rem;
+}
+
+form input {
+  border: 1px solid lightgray;
+  font-size: 1rem;
+  height: 3rem;
+  padding-left: 0.5rem;
+}
+
+.dropdown {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 2rem;
+}
+
+.dropdown i {
+  font-size: 1.5rem;
+  margin-top: 1rem;
+}
+
+.select-container img {
+  max-width: 2rem;
+}
+
+.select-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 6rem;
+  border-radius: 0.5rem;
+  border: 1px solid lightgray;
+}
+
+.select-container select {
+  font-size: 1rem;
+  width: auto;
+}
+
+.msg {
+  margin: 2rem 0 2rem 0;
+}
+
+button {
+  height: 3rem;
+  background-color: #af4d98;
+  color: #fff;
+  font-size: 1.15rem;
+  cursor: pointer;
+}
+button:hover{
+  border-radius: 1.5rem;
+  transform: scale(1.03);
+  box-shadow: 0 0 25px rgba(86, 87, 87, 0.6);
+  outline: 2px solid transparent;
+  outline-offset: 4px;
+  animation: borderGlow 1s ease-in infinite alternate;
+
+}
